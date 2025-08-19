@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Plants Lover Section</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #f9f9f9;
+    }
+
+    /* Section wrapper */
+    .plants-lover {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 40px;
+      padding: 60px 40px;
+    }
+
+    /* Image */
+    .plants-lover img {
+      flex: 1;
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    /* Content */
+    .plants-lover-content {
+      flex: 1;
+    }
+
+    .plants-lover-content h2 {
+      font-size: 32px;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .plants-lover-content ul {
+      list-style: disc inside;
+      font-size: 18px;
+      line-height: 1.8;
+      color: #555;
+    }
+
+    .plants-lover-content ul li {
+      margin-bottom: 10px;
+    }
+
+    /* -----------------
+       Responsive design
+    -------------------*/
+    @media (max-width: 768px) {
+      .plants-lover {
+        flex-direction: column; /* stack vertically */
+        padding: 40px 20px;
+        text-align: left;
+      }
+
+      .plants-lover-content h2 {
+        font-size: 26px;
+      }
+
+      .plants-lover-content ul {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="plants-lover">
+    <!-- Left: Image -->
+    <img src="https://via.placeholder.com/500x350" alt="Plants Lover">
+
+    <!-- Right: Content -->
+    <div class="plants-lover-content">
+      <h2>Why Plant Lovers Choose Us</h2>
+      <ul>
+        <li>Fresh and healthy plants delivered at your doorstep</li>
+        <li>Wide variety of indoor and outdoor plants</li>
+        <li>Eco-friendly pots and sustainable practices</li>
+        <li>Free care tips and plant guides with every order</li>
+      </ul>
+    </div>
+  </section>
+
+</body>
+</html>

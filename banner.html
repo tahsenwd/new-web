@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Banner</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Banner container */
+    .banner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 50px;
+      background: #f9f9f9;
+      gap: 40px;
+    }
+
+    /* Text section */
+    .banner-content {
+      flex: 1;
+    }
+
+    .banner-content h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+      color: #2c3e50;
+    }
+
+    .banner-content p {
+      font-size: 18px;
+      line-height: 1.6;
+      color: #555;
+    }
+
+    /* Image section */
+    .banner-image {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+
+    .banner-image img {
+      max-width: 100%;
+      border-radius: 10px;
+    }
+
+    /* -----------------
+       Responsive design
+    -------------------*/
+    @media (max-width: 768px) {
+      .banner {
+        flex-direction: column; /* stack vertically */
+        text-align: left;
+        padding: 30px 20px;
+      }
+
+      .banner-content h1 {
+        font-size: 28px;
+      }
+
+      .banner-content p {
+        font-size: 16px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <section class="banner">
+    <div class="banner-content">
+      <h1>Grow Your Green Space</h1>
+      <p>
+        Discover the best collection of indoor and outdoor plants that bring 
+        life to your home and workspace. Fresh, healthy, and delivered to your door.
+      </p>
+    </div>
+    <div class="banner-image">
+      <img src="https://via.placeholder.com/500x350" alt="Banner Image">
+    </div>
+  </section>
+
+</body>
+</html>

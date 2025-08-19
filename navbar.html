@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Navbar</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+    }
+
+    /* Navbar container */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 40px;
+      background: #2c3e50;
+      color: white;
+    }
+
+    /* Logo / website name */
+    .navbar .logo {
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    /* Menu items */
+    .navbar .menu {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+    }
+
+    .navbar .menu a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      transition: color 0.3s ease;
+    }
+
+    .navbar .menu a:hover {
+      color: #1abc9c;
+    }
+
+    /* Cart icon */
+    .cart {
+      font-size: 20px;
+      cursor: pointer;
+    }
+
+    /* -----------------
+       Responsive design
+    -------------------*/
+    @media (max-width: 768px) {
+      .navbar {
+        padding: 15px 20px;
+      }
+
+      /* hide menu links */
+      .navbar .menu a {
+        display: none;
+      }
+
+      /* keep only cart visible */
+      .navbar .cart {
+        display: block;
+        font-size: 22px;
+      }
+
+      /* logo left, cart right */
+      .navbar {
+        display: flex;
+        justify-content: space-between;
+      }
+    }
+  </style>
+  <!-- Font Awesome for cart icon -->
+  <script src="https://kit.fontawesome.com/yourkitid.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <nav class="navbar">
+    <div class="logo">MyWebsite</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Services</a>
+      <a href="#">Contact</a>
+      <span class="cart"><i class="fas fa-shopping-cart"></i></span>
+    </div>
+  </nav>
+
+</body>
+</html>
